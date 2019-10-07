@@ -17,3 +17,8 @@ Pinhole is a platform where anyone can go to find out job data in the United Sta
 
 ## Backlog
 
+
+## Tools
+* Slack
+* Google Docs, Sheets
+
