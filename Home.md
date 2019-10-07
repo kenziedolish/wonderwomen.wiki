@@ -2,9 +2,13 @@
 
 ## Team
 * Shayna Rosado
+Email: sr90688p@pace.edu
 * Trevlyn Galvis
+Email: tg30988p@pace.edu
 * Diana Kaltenborn
+Email: dk37104p@pace.edu
 * Mackenzie Dolishny
+Email: md33977p@pace.edu
 
 ## Description
 Pinhole is a platform where anyone can go to find out job data in the United States. A user can see salaries, qualifications, trainings, and other relevant information to find out whether pursuing a certain career path would be right for them. 
