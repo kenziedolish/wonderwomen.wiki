@@ -2,12 +2,16 @@
 
 ## Team
 * Shayna Rosado
+<br />
 Email: sr90688p@pace.edu
 * Trevlyn Galvis
+<br />
 Email: tg30988p@pace.edu
 * Diana Kaltenborn
+<br />
 Email: dk37104p@pace.edu
 * Mackenzie Dolishny
+<br />
 Email: md33977p@pace.edu
 
 ## Description
