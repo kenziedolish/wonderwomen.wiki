@@ -2,7 +2,6 @@
 
 ## Team
 * Shayna Rosado
-<br />
 Email: sr90688p@pace.edu
 * Trevlyn Galvis
 <br />
