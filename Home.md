@@ -16,8 +16,11 @@ Pinhole is a platform where anyone can go to find out job data in the United Sta
 ## Idea Proposal
 [Idea Proposal](https://docs.google.com/document/d/1l5MrRJpkjtiXr0ZmXlXlySmYn851wUwEGehIEi_POF8/edit?usp=sharing)
 
-## Backlog
+## Overall Product Backlog
+[Product Backlog](https://docs.google.com/spreadsheets/d/16OF7r2YAmmSNuUaKpplQYP45mRIqOM3Nx7NGBhhBfos/edit?usp=sharing)
 
+## Sprint Backlogs
+[Sprint 1 Backlog](https://docs.google.com/spreadsheets/d/16OF7r2YAmmSNuUaKpplQYP45mRIqOM3Nx7NGBhhBfos/edit?usp=sharing)
 
 ## Tools
 * Slack
