@@ -20,9 +20,9 @@ Pinhole is a platform where anyone can go to find out job data in the United Sta
 [Product Backlog](https://docs.google.com/spreadsheets/d/16OF7r2YAmmSNuUaKpplQYP45mRIqOM3Nx7NGBhhBfos/edit?usp=sharing)
 
 ## Sprint Backlogs
-[Sprint 1 Backlog](https://docs.google.com/spreadsheets/d/16OF7r2YAmmSNuUaKpplQYP45mRIqOM3Nx7NGBhhBfos/edit?usp=sharing)
-[Sprint 2 Backlog](https://docs.google.com/spreadsheets/d/16OF7r2YAmmSNuUaKpplQYP45mRIqOM3Nx7NGBhhBfos/edit?usp=sharing)
-[Sprint 3 Backlog](https://docs.google.com/spreadsheets/d/16OF7r2YAmmSNuUaKpplQYP45mRIqOM3Nx7NGBhhBfos/edit?usp=sharing)
+* [Sprint 1 Backlog](https://docs.google.com/spreadsheets/d/16OF7r2YAmmSNuUaKpplQYP45mRIqOM3Nx7NGBhhBfos/edit?usp=sharing)
+* [Sprint 2 Backlog](https://docs.google.com/spreadsheets/d/16OF7r2YAmmSNuUaKpplQYP45mRIqOM3Nx7NGBhhBfos/edit?usp=sharing)
+* [Sprint 3 Backlog](https://docs.google.com/spreadsheets/d/16OF7r2YAmmSNuUaKpplQYP45mRIqOM3Nx7NGBhhBfos/edit?usp=sharing)
 
 ## Tools
 * Slack
