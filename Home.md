@@ -26,7 +26,7 @@ Pinhole is a platform where anyone can go to find out job data in the United Sta
 
 ## Demo and Retrospectives
 * [Sprint 1 Retrospective/Demo](https://docs.google.com/document/d/1Y7KnEW2k6LvPzTvcJA2jd9svenLTvFSl1SQUHExo0jU/edit?usp=sharing)
-* [Sprint 2 Retrospective/Demo] (https://docs.google.com/document/d/1U1e21pOhoC1zqJXYkka0mjhLJKLc1gBNAeOkrIMYVBc/edit?usp=sharing)
+* [Sprint 2 Retrospective/Demo](https://docs.google.com/document/d/1U1e21pOhoC1zqJXYkka0mjhLJKLc1gBNAeOkrIMYVBc/edit?usp=sharing)
 
 ## Tools
 * Slack
